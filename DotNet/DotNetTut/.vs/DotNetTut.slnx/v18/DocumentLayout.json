@@ -1,0 +1,304 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\views\\movies\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\views\\movies\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\migrations\\20260327161548_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\migrations\\20260327161548_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\migrations\\20260327161548_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\migrations\\20260327161548_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\views\\helloworld\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\views\\helloworld\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\views\\helloworld\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\views\\helloworld\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\controllers\\helloworldcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\controllers\\helloworldcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\data\\mvcmoviecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\data\\mvcmoviecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\views\\movies\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\views\\movies\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\views\\movies\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\views\\movies\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\views\\movies\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\views\\movies\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|c:\\users\\egor\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u044F\u043F\\mvc\\dotnettut\\dotnettut\\models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CDDB360-7DDC-239D-AC43-AE92C50C83D1}|DotNetTut\\DotNetTut.csproj|solutionrelative:dotnettut\\models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Models\\SeedData.cs",
+              "RelativeDocumentMoniker": "DotNetTut\\Models\\SeedData.cs",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Models\\SeedData.cs",
+              "RelativeToolTip": "DotNetTut\\Models\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T15:20:35.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Program.cs",
+              "RelativeDocumentMoniker": "DotNetTut\\Program.cs",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Program.cs",
+              "RelativeToolTip": "DotNetTut\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T15:20:00.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\Movies\\Delete.cshtml",
+              "RelativeDocumentMoniker": "DotNetTut\\Views\\Movies\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\Movies\\Delete.cshtml",
+              "RelativeToolTip": "DotNetTut\\Views\\Movies\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T15:11:47.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\Movies\\Edit.cshtml",
+              "RelativeDocumentMoniker": "DotNetTut\\Views\\Movies\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\Movies\\Edit.cshtml",
+              "RelativeToolTip": "DotNetTut\\Views\\Movies\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T15:11:42.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\Movies\\Create.cshtml",
+              "RelativeDocumentMoniker": "DotNetTut\\Views\\Movies\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\Movies\\Create.cshtml",
+              "RelativeToolTip": "DotNetTut\\Views\\Movies\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T15:11:38.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\Movies\\Index.cshtml",
+              "RelativeDocumentMoniker": "DotNetTut\\Views\\Movies\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\Movies\\Index.cshtml",
+              "RelativeToolTip": "DotNetTut\\Views\\Movies\\Index.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T15:07:13.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MvcMovieContext.cs",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Data\\MvcMovieContext.cs",
+              "RelativeDocumentMoniker": "DotNetTut\\Data\\MvcMovieContext.cs",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Data\\MvcMovieContext.cs",
+              "RelativeToolTip": "DotNetTut\\Data\\MvcMovieContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T15:11:26.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\Movies\\Details.cshtml",
+              "RelativeDocumentMoniker": "DotNetTut\\Views\\Movies\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\Movies\\Details.cshtml",
+              "RelativeToolTip": "DotNetTut\\Views\\Movies\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T15:05:24.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260327161548_InitialCreate.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Migrations\\20260327161548_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "DotNetTut\\Migrations\\20260327161548_InitialCreate.Designer.cs",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Migrations\\20260327161548_InitialCreate.Designer.cs",
+              "RelativeToolTip": "DotNetTut\\Migrations\\20260327161548_InitialCreate.Designer.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T15:02:30.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "DotNetTut\\Controllers\\MoviesController.cs",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "DotNetTut\\Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T16:13:07.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260327161548_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Migrations\\20260327161548_InitialCreate.cs",
+              "RelativeDocumentMoniker": "DotNetTut\\Migrations\\20260327161548_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Migrations\\20260327161548_InitialCreate.cs",
+              "RelativeToolTip": "DotNetTut\\Migrations\\20260327161548_InitialCreate.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA+wCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T16:15:49.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\appsettings.json",
+              "RelativeDocumentMoniker": "DotNetTut\\appsettings.json",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\appsettings.json",
+              "RelativeToolTip": "DotNetTut\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-27T16:22:39.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "DotNetTut\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Models\\Movie.cs",
+              "RelativeToolTip": "DotNetTut\\Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T16:08:08.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Welcome.cshtml",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\HelloWorld\\Welcome.cshtml",
+              "RelativeDocumentMoniker": "DotNetTut\\Views\\HelloWorld\\Welcome.cshtml",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\HelloWorld\\Welcome.cshtml",
+              "RelativeToolTip": "DotNetTut\\Views\\HelloWorld\\Welcome.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T15:58:45.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\HelloWorld\\Index.cshtml",
+              "RelativeDocumentMoniker": "DotNetTut\\Views\\HelloWorld\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\HelloWorld\\Index.cshtml",
+              "RelativeToolTip": "DotNetTut\\Views\\HelloWorld\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T13:59:34.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HelloWorldController.cs",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Controllers\\HelloWorldController.cs",
+              "RelativeDocumentMoniker": "DotNetTut\\Controllers\\HelloWorldController.cs",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Controllers\\HelloWorldController.cs",
+              "RelativeToolTip": "DotNetTut\\Controllers\\HelloWorldController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T12:35:45.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DotNetTut\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Egor\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u042F\u041F\\MVC\\DotNetTut\\DotNetTut\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DotNetTut\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T14:02:45.17Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
