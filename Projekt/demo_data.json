@@ -1,0 +1,83 @@
+[
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$demo$dnziWOw5NBWSoP4nL2PLO344RxQBb0nQg4JMqwb+UAs=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "demo",
+      "first_name": "",
+      "last_name": "",
+      "email": "demo@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-01-01T00:00:00Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "movies.genre",
+    "pk": 1,
+    "fields": {
+      "name": "Dramat"
+    }
+  },
+  {
+    "model": "movies.genre",
+    "pk": 2,
+    "fields": {
+      "name": "Sci-Fi"
+    }
+  },
+  {
+    "model": "movies.genre",
+    "pk": 3,
+    "fields": {
+      "name": "Komedia"
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 1,
+    "fields": {
+      "title": "Matrix",
+      "director": "Lana Wachowski, Lilly Wachowski",
+      "rating": 9,
+      "description": "Programista odkrywa ukryta prawde o swiecie i dolacza do walki o wolnosc.",
+      "release_year": 1999,
+      "created_at": "2026-01-01T10:00:00Z",
+      "owner": 1,
+      "genres": [2]
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 2,
+    "fields": {
+      "title": "Forrest Gump",
+      "director": "Robert Zemeckis",
+      "rating": 8,
+      "description": "Historia czlowieka, ktory przypadkiem uczestniczy w waznych wydarzeniach XX wieku.",
+      "release_year": 1994,
+      "created_at": "2026-01-01T11:00:00Z",
+      "owner": 1,
+      "genres": [1]
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 3,
+    "fields": {
+      "title": "The Grand Budapest Hotel",
+      "director": "Wes Anderson",
+      "rating": 8,
+      "description": "Barwna opowiesc o hotelowym konsjerzu, przyjazni i pewnym cennym obrazie.",
+      "release_year": 2014,
+      "created_at": "2026-01-01T12:00:00Z",
+      "owner": 1,
+      "genres": [3]
+    }
+  }
+]

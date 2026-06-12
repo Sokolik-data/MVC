@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Gatunki{% endblock %}
+
+{% block content %}
+<section class="page-head">
+  <div>
+    <h1>Gatunki</h1>
+    <p>Zarzadzaj gatunkami dostepnymi przy dodawaniu filmow.</p>
+  </div>
+  <a class="button primary" href="{% url 'genre_create' %}">Dodaj gatunek</a>
+</section>
+
+<section class="list-stack">
+  {% for genre in genres %}
+    <article class="genre-row">
+      <strong>{{ genre.name }}</strong>
+      <div class="actions">
+        <a class="button" href="{% url 'genre_update' genre.pk %}">Edytuj</a>
+        <a class="button danger" href="{% url 'genre_delete' genre.pk %}">Usun</a>
+      </div>
+    </article>
+  {% empty %}
+    <p class="empty">Brak gatunkow. Dodaj pierwszy gatunek, aby byl dostepny w formularzu filmu.</p>
+  {% endfor %}
+</section>
+{% endblock %}

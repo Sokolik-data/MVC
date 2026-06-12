@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}{% if object %}Edycja filmu{% else %}Dodawanie filmu{% endif %}{% endblock %}
+
+{% block content %}
+<section class="form-panel">
+  <h1>{% if object %}Edycja filmu{% else %}Dodawanie filmu{% endif %}</h1>
+  <form method="post" novalidate>
+    {% csrf_token %}
+    {{ form.non_field_errors }}
+    {% for field in form %}
+      <label>
+        <span>{{ field.label }}</span>
+        {{ field }}
+        {% if field.errors %}
+          <small class="error">{{ field.errors|striptags }}</small>
+        {% endif %}
+      </label>
+    {% endfor %}
+    <div class="actions">
+      <button class="button primary" type="submit">Zapisz</button>
+      <a class="button subtle" href="{% url 'movie_list' %}">Anuluj</a>
+    </div>
+  </form>
+</section>
+{% endblock %}

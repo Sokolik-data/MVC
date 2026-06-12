@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}Usuwanie filmu{% endblock %}
+
+{% block content %}
+<section class="form-panel">
+  <h1>Usun film</h1>
+  <p>Czy na pewno chcesz usunac "{{ object.title }}"?</p>
+  <form method="post">
+    {% csrf_token %}
+    <div class="actions">
+      <button class="button danger" type="submit">Usun</button>
+      <a class="button subtle" href="{% url 'movie_detail' object.pk %}">Anuluj</a>
+    </div>
+  </form>
+</section>
+{% endblock %}

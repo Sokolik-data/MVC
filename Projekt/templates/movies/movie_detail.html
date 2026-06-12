@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}{{ movie.title }}{% endblock %}
+
+{% block content %}
+<article class="detail">
+  <div class="detail__head">
+    <div>
+      <p class="eyebrow">{{ movie.release_year }} | ocena {{ movie.rating }}/10</p>
+      <h1>{{ movie.title }}</h1>
+      <p>Rezyser: {{ movie.director }}</p>
+    </div>
+    {% if user == movie.owner %}
+      <div class="actions">
+        <a class="button" href="{% url 'movie_update' movie.pk %}">Edytuj</a>
+        <a class="button danger" href="{% url 'movie_delete' movie.pk %}">Usun</a>
+      </div>
+    {% endif %}
+  </div>
+
+  <div class="tags">
+    {% for genre in movie.genres.all %}
+      <span>{{ genre.name }}</span>
+    {% endfor %}
+  </div>
+
+  <p class="description">{{ movie.description }}</p>
+  <p class="muted">Dodano przez {{ movie.owner.username }}: {{ movie.created_at|date:"Y-m-d H:i" }}</p>
+</article>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}Usuwanie gatunku{% endblock %}
+
+{% block content %}
+<section class="form-panel">
+  <h1>Usun gatunek</h1>
+  <p>Czy na pewno chcesz usunac "{{ object.name }}"?</p>
+  <form method="post">
+    {% csrf_token %}
+    <div class="actions">
+      <button class="button danger" type="submit">Usun</button>
+      <a class="button subtle" href="{% url 'genre_list' %}">Anuluj</a>
+    </div>
+  </form>
+</section>
+{% endblock %}
